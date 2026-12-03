@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kolhapuri Feast - homemade Kolhapuri food, biryani, thali and takeaway orders.">
+  <title>Kolhapuri Feast | Homemade Goodness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">KF</span><span>KOLHAPURI <b>FEAST</b><small>HOMEMADE GOODNESS</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">Our Story</a><a href="#order">How to Order</a>
+      <a class="nav-cta" href="#menu">Explore Menu ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">HOMEMADE • FRESHLY PREPARED • KOLHAPURI FLAVOUR</p>
+        <h1>A taste of<br><em>Kolhapur.</em></h1>
+        <p class="hero-copy">Homemade goodness, one bite at a time. Discover biryani, thali and much-loved Maharashtrian flavours, made with care.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#menu">Explore the Menu <span>↗</span></a><a class="button button-ghost" href="#order">How to Order</a></div>
+        <div class="hero-footnote"><span>✦</span> PRE-ORDERS & TAKEAWAY</div>
+      </div>
+      <div class="hero-stamp">MADE WITH<br><b>LOVE</b><br>IN EVERY BITE</div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>Homemade</strong><span>Made with care</span></div>
+      <div><strong>Kolhapuri</strong><span>Bold local flavours</span></div>
+      <div><strong>Pre-order</strong><span>Plan your meal ahead</span></div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">GOOD FOOD, GOOD MOOD</p>
+        <h2>Explore our <em>menu</em></h2>
+        <p>Choose your favourites and send your order directly on WhatsApp.</p>
+      </div>
+      <div class="menu-tools">
+        <div class="filters" aria-label="Filter menu">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="biryani">Biryani</button>
+          <button class="filter" data-filter="thali">Thali & Combos</button>
+          <button class="filter" data-filter="curries">Curries & Sides</button>
+        </div>
+        <div class="cart-pill">Your order <b id="cartCount">0</b></div>
+      </div>
+      <div class="food-grid" id="foodGrid">
+        <article class="food-card" data-category="biryani">
+          <img src="https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=900&q=85" alt="Chicken biryani">
+          <div class="food-info"><span class="tag">BIRYANI</span><h3>Chicken Biryani</h3><p>1 kg chicken biryani, as listed in the supplied menu.</p><div class="food-bottom"><strong>₹900</strong><button class="add-btn" data-name="Chicken Biryani (1 kg)" data-price="900">Add +</button></div></div>
+        </article>
+        <article class="food-card" data-category="biryani">
+          <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=85" alt="Egg biryani">
+          <div class="food-info"><span class="tag">BIRYANI</span><h3>Egg Biryani</h3><p>1 kg biryani, noted as approximately 10 eggs.</p><div class="food-bottom"><strong>₹700</strong><button class="add-btn" data-name="Egg Biryani (1 kg)" data-price="700">Add +</button></div></div>
+        </article>
+        <article class="food-card" data-category="biryani">
+          <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=85" alt="Mutton biryani">
+          <div class="food-info"><span class="tag">BIRYANI</span><h3>Mutton Biryani</h3><p>1 kg mutton biryani, as listed in the catalogue.</p><div class="food-bottom"><strong>₹1,500</strong><button class="add-btn" data-name="Mutton Biryani (1 kg)" data-price="1500">Add +</button></div></div>
+        </article>
+        <article class="food-card" data-category="thali">
+          <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85" alt="Kolhapuri chicken thali" onerror="this.src='https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85'">
+          <div class="food-info"><span class="tag">THALI</span><h3>Kolhapuri Chicken Thali</h3><p>Chicken masala / chicken fry and accompaniments.</p><div class="food-bottom"><strong>₹280</strong><button class="add-btn" data-name="Kolhapuri Chicken Thali" data-price="280">Add +</button></div></div>
+        </article>
+        <article class="food-card" data-category="curries">
+          <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=85" alt="Egg curry">
+          <div class="food-info"><span class="tag">CURRY</span><h3>Egg Curry</h3><p>Egg curry, 3 eggs, as shown in the catalogue.</p><div class="food-bottom"><strong>₹120</strong><button class="add-btn" data-name="Egg Curry (3 eggs)" data-price="120">Add +</button></div></div>
+        </article>
+        <article class="food-card" data-category="curries">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Dal tadka">
+          <div class="food-info"><span class="tag">SIDE</span><h3>Dal Tadka</h3><p>1 litre portion, as listed in the catalogue.</p><div class="food-bottom"><strong>₹250</strong><button class="add-btn" data-name="Dal Tadka (1 litre)" data-price="250">Add +</button></div></div>
+        </article>
+        <article class="food-card" data-category="curries">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=900&q=85" alt="Chicken masala">
+          <div class="food-info"><span class="tag">MASALA</span><h3>Chicken Masala</h3><p>1 kg ₹450 / ½ kg ₹350, according to the poster.</p><div class="food-bottom"><strong>From ₹350</strong><button class="add-btn" data-name="Chicken Masala (please specify ½ kg or 1 kg)" data-price="350">Add +</button></div></div>
+        </article>
+      </div>
+      <p class="menu-note">Menu and prices are transcribed from the screenshots you provided. Please confirm all details before publishing.</p>
+    </section>
+
+    <section class="story-section" id="about">
+      <div class="story-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=85" alt="Homemade Indian meal"></div>
+      <div class="story-copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>Homemade goodness.<br><em>Authentic flavour.</em></h2><p>Kolhapuri Feast brings homemade food and comforting flavours to your table. From biryani to thali and curries, every order is prepared with care.</p><a href="#order" class="text-link">Order for your next meal ↗</a></div>
+    </section>
+
+    <section class="order-section section" id="order">
+      <div class="section-heading"><p class="eyebrow">FRESH FOOD, MADE TO ORDER</p><h2>Make it a <em>feast.</em></h2><p>Add dishes to your order, then send the list to us on WhatsApp.</p></div>
+      <div class="order-panel">
+        <div><h3>Your selection</h3><div id="cartItems" class="cart-items">Your cart is empty. Add something tasty from the menu.</div><div class="cart-total"><span>Estimated total</span><strong id="cartTotal">₹0</strong></div></div>
+        <div class="customer-fields"><label>Your name<input id="customerName" type="text" placeholder="Enter your name"></label><label>Delivery / pickup details<input id="customerAddress" type="text" placeholder="Area and full address"></label><label>Notes (optional)<textarea id="customerNotes" rows="3" placeholder="Quantity, preferred time, special instructions"></textarea></label><button id="sendOrder" class="button button-primary full">Send Order on WhatsApp ↗</button><small>Sending opens WhatsApp with your order details. Your order is not confirmed until the business replies.</small></div>
+      </div>
+      <div class="advance-note"><span>PLEASE NOTE</span><p>The supplied poster says orders should be placed 1 day in advance. Please confirm availability and delivery before payment.</p></div>
+    </section>
+
+    <section class="contact-section">
+      <div><p class="eyebrow">LET'S CONNECT</p><h2>Have a question?</h2><p>Message us on WhatsApp for menu details, availability and orders.</p></div>
+      <a class="button button-primary" href="https://wa.me/917028365934" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">KF</span><span>KOLHAPURI <b>FEAST</b><small>HOMEMADE GOODNESS</small></span></a><p>Homemade goodness, one bite at a time.</p><small>© <span id="year"></span> Kolhapuri Feast. All rights reserved.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
